@@ -91,6 +91,33 @@ best current customers.
 
 ---
 
+## Dashboard
+
+A three-page Power BI dashboard built on a star schema of the cleaned data,
+with DAX measures and cross-filtering across pages.
+
+**Sales overview** — monthly revenue, top products and KPIs, filterable by
+year, channel and country.
+
+![Sales overview](outputs/dashboard_sales.png)
+
+**Price breaks** — median unit price and order volume by quantity band.
+Selecting a single product shows its own ladder, which is far flatter than
+the cross-product view, and selecting a customer segment shows that price
+does not move with customer value.
+
+![Price breaks](outputs/dashboard_pricing.png)
+
+**Customer segments** — revenue and headcount by RFM segment, with an RFM
+scatter sized by customer value.
+
+![Customer segments](outputs/dashboard_customers.png)
+
+The model file is `dashboard/retail_pricing_dashboard.pbix`. It reads the
+four CSV exports produced by `07_export_for_powerbi`.
+
+---
+
 ## Method
 
 | Notebook | Contents |
